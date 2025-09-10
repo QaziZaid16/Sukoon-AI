@@ -10,8 +10,9 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['Literata', 'serif'],
+        headline: ['Belleza', 'sans-serif'],
+        urdu: ['Noto Nastaliq Urdu', 'serif'],
         code: ['monospace'],
       },
       colors: {
